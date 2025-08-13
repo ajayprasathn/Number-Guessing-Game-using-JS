@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guessing Page</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+    <style>
+      body{
+        background-image: url(./image/next.webp);
+         background-repeat: no-repeat;
+        background-size: cover;
+      }
+    </style>
+    
+  </head>
+  <body>
+    <center>
+      <div class="next" style="width: 75%">
+        <center>
+          <h3>
+            Welcome To The Number Guessing Game. A random number between 1-100
+            will be chosen. Try to guess it!
+          </h3>
+        </center>
+
+        <div class="flex">
+          <div>
+            <input type="number" style="height: 25px" placeholder="Enter number" />
+          </div>
+          <div>
+            <button id="but2">Submit</button>
+          </div>
+        </div>
+
+        <div class="lives">
+          <div>
+            <h3>Remaining Lives</h3>
+          </div>
+          <div style="display:flex; align-items:center; margin-left:10px;">
+            <img src="./image/Life alive.webp" width="20px" style="margin-right:5px;" />
+            <h4 style="margin:0;" id="livesCount"></h4>
+          </div>
+        </div>
+      </div>
+    </center>
+  </body>
+</html>
